@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.DS_Store
+*.swp
+*.log
+*.lock
+
+# docs and job scripts
+*.md
+*.sbatch
+
+# model/data artifacts
+**/*.pt
+**/*.ckpt
+**/*.safetensors
+**/*.parquet
+**/*.tar.gz
+**/*.mp4
+**/*.slurm
+**/checkpoints/
+**/wandb/
+**/outputs/
+
+# local caches
+.hf_cache/
+.tmp_pip_cache/
+.torchinductor_cache/
+.triton/
+
+# eval outputs
+JustRL/evals/eval_outputs/
+JustRL/evals/slurm_eval_*
+
+# tensorboard and data logs
+GRESO/tensorboard/
+GRESO/tensorboard_log/
+GRESO/data-log/
+GRESO/data/dapo_math/
+GRESO/data/math500/
+GRESO/data/aime*/
